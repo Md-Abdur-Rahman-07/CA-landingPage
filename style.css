@@ -20,9 +20,7 @@ a,ul,ul li{
 }
 
 /* Hide scrollbar in webkit-based browsers (Chrome, Safari) */
-::-webkit-scrollbar {
-    display: none;
-}
+/* scrollbars stay visible so visitors can see the page length */
 
 /* Hide scrollbar in Firefox */
 ::-moz-scrollbar {
@@ -36,7 +34,7 @@ a,ul,ul li{
 
 /*-----------HEADER SECTION CSS-----------------*/
 header .head1{
-	background:#DF0A0A;
+	background:#B4090D;
 	color:white;
 	height:6vh;
 	display:flex;
@@ -112,7 +110,7 @@ header .head13{
     font-size: 18px;
     font-weight: 700;
     border:none;
-    background:#DF0A0A;
+    background:#B4090D;
     color:white;
     border-radius:30px;
     padding: 6px 0 0 0 !important;
@@ -124,8 +122,8 @@ header .head13{
 
 #head2 .btnn1:hover{
     background:#ffffff;
-    color:#DF0A0A;
-    border: 2px solid #DF0A0A;
+    color:#B4090D;
+    border: 2px solid #B4090D;
     transition:.5s;
 }
 
@@ -134,7 +132,7 @@ header .head13{
 }
 
 #head2 .nav-link:hover{
-    color:#DF0A0A!important;
+    color:#B4090D!important;
     transition:.2s;
 }
 
@@ -192,7 +190,7 @@ header .head13{
     height: 40px;
     text-align:center;
     border: none;
-    background: red;
+    background: #B4090D;
     color: white;
     font-weight: 700;
     font-size: 17px;
@@ -206,7 +204,7 @@ header .head13{
 
 .intro-2 a:hover{
     background: white;
-    color: red;
+    color: #B4090D;
     transition: 1s;
 }
 
@@ -241,7 +239,7 @@ header .head13{
 }
 
 .c-item-1{
-    background-image:url(img/interior/immersive-brand-activation.jpg) ;
+    background-image:url(img/w/immersive-brand-activation.webp) ;
     height:600px;
     width: 100%;
     background-size: cover;
@@ -249,7 +247,7 @@ header .head13{
     background-repeat: no-repeat;
 }
 .c-item-2{
-    background-image: url(img/concept/immersive-event-producer.jpg);
+    background-image: url(img/w/immersive-event-producer.webp);
     height:600px;
     width: 100%;
     background-size: cover;
@@ -257,7 +255,7 @@ header .head13{
     background-repeat: no-repeat;
 }
 .c-item-3{
-    background-image: url(img/concept/creative_visualisations.jpg);
+    background-image: url(img/w/creative-visualisations.webp);
     height:600px;
     width: 100%;
     background-size: cover;
@@ -381,11 +379,11 @@ header .head13{
 }
 
 .about ol li i{
-    color: #DF0A0A;
+    color: #B4090D;
 }
 
 .about a{
-    background: #DF0A0A;
+    background: #B4090D;
     display: block;
     width:200px;
     height: 45px;
@@ -402,8 +400,8 @@ header .head13{
 
 .about a:hover{
     background: #fff;
-    border: 1px solid #DF0A0A;
-    color: #DF0A0A;
+    border: 1px solid #B4090D;
+    color: #B4090D;
 }
 
 .about #img-1{
@@ -442,7 +440,7 @@ header .head13{
 	flex-direction:row;
 	justify-content:center;
 	align-items:center;
-	background:#DF0A0A;
+	background:#B4090D;
 	color:white;
 	width:250px;
 	height:auto;
@@ -661,7 +659,7 @@ header .head13{
 
 .services{
     height:auto;
-    background:url(img/bg-01.jpg) center;
+    background:url(img/w/bg-01.webp) center;
     padding: 20px 0 30px 0;
     background-size: cover;
     margin: -20px 0 0 0;
@@ -718,7 +716,7 @@ header .head13{
 }
 
 .div61 h5{
-	color:#DF0A0A;
+	color:#B4090D;
     font-size: 20px;
     line-height: 33px;
     font-weight: 700;
@@ -733,7 +731,7 @@ header .head13{
 }
 
 .div61 a:hover{
-    color: #DF0A0A;
+    color: #B4090D;
 }
 
 .div61 p{
@@ -747,23 +745,23 @@ header .head13{
 	box-shadow:1px 1px 2px gray;
 	margin:0 10px 0 0;
 	border-radius:50%;
-    color: #DF0A0A;
+    color: #B4090D;
     padding: .5rem;
 }
 
 .div61 i:hover{
-	background:#DF0A0A;
+	background:#B4090D;
 	color:#FFFFFF;
 	transition:1s;
 }
 
 .div61 h6:hover{
-	color:#DF0A0A;
+	color:#B4090D;
 	transition:1s;
 }
 
 .div61 h5:hover{
-	color:#DF0A0A;
+	color:#B4090D;
 	transition:1s;
 }
 
@@ -806,7 +804,7 @@ header .head13{
 .cta{
     display: grid;
     grid-template-columns: 1.2fr 0.8fr;
-    background:linear-gradient(rgba(255,0,0,0.7),rgba(255,0,0,0.4)), url("img/concept/3D Render - Example 2.jpg");
+    background:linear-gradient(rgba(180,9,13,0.78),rgba(180,9,13,0.5)), url("img/w/concept-3d-render.webp");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -817,7 +815,7 @@ header .head13{
 }
 
 .cta a{
-    background: #DF0A0A;
+    background: #B4090D;
     display: block;
     width:200px;
     height: 45px;
@@ -836,8 +834,8 @@ header .head13{
 
 .cta a:hover{
     background: #fff;
-    border: 1px solid #DF0A0A;
-    color: #DF0A0A;
+    border: 1px solid #B4090D;
+    color: #B4090D;
 }
 
 .cta h3{
@@ -926,7 +924,7 @@ header .head13{
 }
 
 .title p{
-    color:#DF0A0A;
+    color:#B4090D;
     font-size: 20px;
     text-align: center;
     font-weight: 400;
@@ -965,7 +963,7 @@ header .head13{
 }
 
 .title-2 p{
-    color:#DF0A0A;
+    color:#B4090D;
     font-size: 20px;
     font-weight: 400;
     margin: -110px 0 5px 0;
@@ -1273,7 +1271,7 @@ header .head13{
 }
 
 .showreel a{
-    background: #DF0A0A;
+    background: #B4090D;
     display: block;
     width:200px;
     height: 45px;
@@ -1290,8 +1288,8 @@ header .head13{
 
 .showreel a:hover{
     background: #fff;
-    border: 1px solid #DF0A0A;
-    color: #DF0A0A;
+    border: 1px solid #B4090D;
+    color: #B4090D;
 }
 
 .video-container {
@@ -1574,7 +1572,7 @@ header .head13{
 
 .map h4{
     font-size: 17px;
-    color: #DF0A0A;
+    color: #B4090D;
     font-weight: 700;
     line-height: 30px;
     margin-top: 20px;
@@ -1619,7 +1617,7 @@ header .head13{
 
 /*-----------FOOTER SECTION CSS-----------------*/
 footer{
-    background: url("img/footer-bg.jpg") center;
+    background: url("img/w/footer-bg.webp") center;
     width: 100%;
     height:  auto;
     background-size: cover;
@@ -1689,7 +1687,7 @@ footer ul li a{
 }
 
 footer ul li a:hover{
-    color: #DF0A0A;
+    color: #B4090D;
 }
 
 footer p{
@@ -1701,7 +1699,7 @@ footer p{
 }
 
 footer i{
-    color: #DF0A0A;
+    color: #B4090D;
 }
 
 footer hr{
